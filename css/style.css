@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #646774 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: rgba(142, 155, 212, 0.521);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    padding: 50px 40px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #185058;
+    margin-bottom: 40px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 30px;
+    text-decoration: none;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 1s ease;
+    box-shadow: 0 8px 20px rgba(5, 1, 240, 0.979);
+    border: 3px solid;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(131, 15, 15, 0.3), transparent);
+    transition: left 1s;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(160, 9, 9, 0.25);
+}
+
+.btn:hover .btn-icon {
+    animation: girarIcono 0.6s ease-in-out;
+}
+
+@keyframes girarIcono {
+    0% {
+        transform: rotateY(0deg) scale(1);
+    }
+    50% {
+        transform: rotateY(180deg) scale(1.2);
+    }
+    100% {
+        transform: rotateY(360deg) scale(1);
+    }
+}
+
+.btn-1 {
+    background: linear-gradient(135deg, #0652df, #ee5a24);
+    color: white;
+    border-color: #7ed6df;
+}
+
+.btn-2 {
+    background: linear-gradient(135deg, #0652df, #ee5a24);
+    color: white;
+    border-color: #7ed6df;
+}
+
+.btn-icon {
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+.btn-text {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.note {
+    margin-top: 25px;
+    color: #a03f3f;
+    font-size: 14px;
+    font-style: italic;
+}
+
+footer {
+    background: rgba(5, 150, 247, 0.575);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+footer h1 {
+    color: rgb(56, 23, 240);
+    font-size: 30px;
+    margin-bottom: 5px;
+    background: none;
+}
+
+footer p {
+    color: rgb(56, 23, 240);
+    font-size: 20px;
+}
